@@ -11,15 +11,71 @@ html {
   font-style: normal;
 }
 
+.container{
+  padding-top: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+
 .header {
   height: 100vh;
   background-image: url("../images/image.1.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  color: white;
-  display: flex;
 
+  .panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #e0e8e5;
+    text-transform: uppercase;
+    padding: 16px 25px;
+    border-radius: 50px;
+    margin: 0 auto;
+    background-color: rgb(34 54 58 / 50%);
+    .logo {
+      font-size: 32px;
+      font-weight: 600;
+    }
+    .links {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+      list-style: none;
+      color: #e0e8e5;
+      font-size: 16px;
+    }
+    .soc_icons {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 20px;
+
+      .inst, .tg, .tt {
+        width: 18px;
+        height: 18px;
+        display: block;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .inst {
+        background-image: url("../images/inst.svg");
+      }
+      .tg {
+        background-image: url("../images/tg.svg");
+      }
+      .tt {
+        background-image: url("../images/tt.svg");
+      }
+    }
+  }
 }
 
 

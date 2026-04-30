@@ -12,14 +12,81 @@ html {
   font-style: normal;
 }
 
+.container {
+  padding-top: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
 .header {
   height: 100vh;
   background-image: url("../images/image.1.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  color: white;
+}
+.header .panel {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  color: #e0e8e5;
+  text-transform: uppercase;
+  padding: 16px 25px;
+  border-radius: 50px;
+  margin: 0 auto;
+  background-color: rgba(34, 54, 58, 0.5);
+}
+.header .panel .logo {
+  font-size: 32px;
+  font-weight: 600;
+}
+.header .panel .links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 60px;
+  list-style: none;
+  color: #e0e8e5;
+  font-size: 16px;
+}
+.header .panel .soc_icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  gap: 20px;
+}
+.header .panel .soc_icons .inst, .header .panel .soc_icons .tg, .header .panel .soc_icons .tt {
+  width: 18px;
+  height: 18px;
+  display: block;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.header .panel .soc_icons .inst {
+  background-image: url("../images/inst.svg");
+}
+.header .panel .soc_icons .tg {
+  background-image: url("../images/tg.svg");
+}
+.header .panel .soc_icons .tt {
+  background-image: url("../images/tt.svg");
 }
